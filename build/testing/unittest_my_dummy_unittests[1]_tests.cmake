@@ -1,5 +1,0 @@
-add_test([=[GoldDummyTestF.fail_dummy]=]  C:/projects/DTE-3607/build/testing/unittest_my_dummy_unittests.exe [==[--gtest_filter=GoldDummyTestF.fail_dummy]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[GoldDummyTestF.fail_dummy]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-add_test([=[GoldDummyTestF.pass_dummy]=]  C:/projects/DTE-3607/build/testing/unittest_my_dummy_unittests.exe [==[--gtest_filter=GoldDummyTestF.pass_dummy]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[GoldDummyTestF.pass_dummy]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  unittest_my_dummy_unittests_TESTS GoldDummyTestF.fail_dummy GoldDummyTestF.pass_dummy)

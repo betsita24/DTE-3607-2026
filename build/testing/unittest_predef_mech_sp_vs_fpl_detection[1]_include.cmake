@@ -1,5 +1,0 @@
-if(EXISTS "C:/projects/DTE-3607/build/testing/unittest_predef_mech_sp_vs_fpl_detection[1]_tests.cmake")
-  include("C:/projects/DTE-3607/build/testing/unittest_predef_mech_sp_vs_fpl_detection[1]_tests.cmake")
-else()
-  add_test(unittest_predef_mech_sp_vs_fpl_detection_NOT_BUILT unittest_predef_mech_sp_vs_fpl_detection_NOT_BUILT)
-endif()

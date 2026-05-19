@@ -1,5 +1,0 @@
-add_test([=[SolverDevLevel0_Fixture001.Test001]=]  C:/projects/DTE-3607/build/testing/unittest_predef_solver_dev_level1.exe [==[--gtest_filter=SolverDevLevel0_Fixture001.Test001]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[SolverDevLevel0_Fixture001.Test001]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-add_test([=[SolverDevLevel1_Fixture001.Test001]=]  C:/projects/DTE-3607/build/testing/unittest_predef_solver_dev_level1.exe [==[--gtest_filter=SolverDevLevel1_Fixture001.Test001]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[SolverDevLevel1_Fixture001.Test001]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  unittest_predef_solver_dev_level1_TESTS SolverDevLevel0_Fixture001.Test001 SolverDevLevel1_Fixture001.Test001)
