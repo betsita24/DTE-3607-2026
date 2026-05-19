@@ -1,0 +1,5 @@
+add_test([=[Mechanics_Sp_vs_Sp_Response.BasicTest]=]  C:/projects/DTE-3607/build/testing/unittest_predef_mech_sp_vs_sp_response.exe [==[--gtest_filter=Mechanics_Sp_vs_Sp_Response.BasicTest]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[Mechanics_Sp_vs_Sp_Response.BasicTest]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[Mechanics_Sp_vs_Sp_Response.DifferentMassTest]=]  C:/projects/DTE-3607/build/testing/unittest_predef_mech_sp_vs_sp_response.exe [==[--gtest_filter=Mechanics_Sp_vs_Sp_Response.DifferentMassTest]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[Mechanics_Sp_vs_Sp_Response.DifferentMassTest]=]  PROPERTIES WORKING_DIRECTORY C:/projects/DTE-3607/build/testing SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  unittest_predef_mech_sp_vs_sp_response_TESTS Mechanics_Sp_vs_Sp_Response.BasicTest Mechanics_Sp_vs_Sp_Response.DifferentMassTest)

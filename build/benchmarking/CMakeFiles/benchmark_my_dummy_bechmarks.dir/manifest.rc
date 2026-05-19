@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/projects/DTE-3607/build/benchmarking/CMakeFiles/benchmark_my_dummy_bechmarks.dir/embed.manifest"

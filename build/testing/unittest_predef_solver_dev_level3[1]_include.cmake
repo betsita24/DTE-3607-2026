@@ -1,0 +1,5 @@
+if(EXISTS "C:/projects/DTE-3607/build/testing/unittest_predef_solver_dev_level3[1]_tests.cmake")
+  include("C:/projects/DTE-3607/build/testing/unittest_predef_solver_dev_level3[1]_tests.cmake")
+else()
+  add_test(unittest_predef_solver_dev_level3_NOT_BUILT unittest_predef_solver_dev_level3_NOT_BUILT)
+endif()

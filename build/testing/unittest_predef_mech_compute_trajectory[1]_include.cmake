@@ -1,0 +1,5 @@
+if(EXISTS "C:/projects/DTE-3607/build/testing/unittest_predef_mech_compute_trajectory[1]_tests.cmake")
+  include("C:/projects/DTE-3607/build/testing/unittest_predef_mech_compute_trajectory[1]_tests.cmake")
+else()
+  add_test(unittest_predef_mech_compute_trajectory_NOT_BUILT unittest_predef_mech_compute_trajectory_NOT_BUILT)
+endif()

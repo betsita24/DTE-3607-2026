@@ -1,0 +1,35 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"3rdparty/gmlib/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 153,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "gmlib_DUMMY::@4af3c928bc245d0d702b",
+	"name" : "gmlib_DUMMY",
+	"paths" : 
+	{
+		"build" : "3rdparty/gmlib",
+		"source" : "3rdparty/gmlib"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

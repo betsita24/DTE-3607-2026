@@ -1,0 +1,550 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Program Files/Microsoft Visual Studio/2022/Preview/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35214 for x64
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      CMakeCXXCompilerId.cpp
+      Microsoft (R) Incremental Linker Version 14.44.35214.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      /out:CMakeCXXCompilerId.exe 
+      CMakeCXXCompilerId.obj 
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/projects/DTE-3607/build/CMakeFiles/3.30.5/CompilerIdCXX/CMakeCXXCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:1243 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        main.c
+        Note: including file: C:\\projects\\DTE-3607\\build\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-pohut0"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-pohut0"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-pohut0'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_71f20
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_71f20.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_71f20.dir\\ /FS -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_71f20.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_71f20.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_71f20.exe /implib:cmTC_71f20.lib /pdb:cmTC_71f20.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/PROGRA~1/MICROS~3/2022/Preview/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/PROGRA~1/MICROS~3/2022/Preview/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35214.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindBLAS.cmake:377 (check_function_exists)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindBLAS.cmake:762 (check_blas_libraries)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/blas/vcpkg-cmake-wrapper.cmake:7 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/blas/vcpkg-cmake-wrapper.cmake:7 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:10 (find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for sgemm_"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-7iuiuw"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-7iuiuw"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "BLAS_openblas_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-7iuiuw'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_fcad3
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo /TP   /DWIN32 /D_WINDOWS /GR /EHsc -DCHECK_FUNCTION_EXISTS=sgemm_ /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_fcad3.dir\\CheckFunctionExists.cxx.obj /FdCMakeFiles\\cmTC_fcad3.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7iuiuw\\CheckFunctionExists.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_fcad3.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_fcad3.dir\\CheckFunctionExists.cxx.obj  /out:cmTC_fcad3.exe /implib:cmTC_fcad3.lib /pdb:cmTC_fcad3.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:89 (enable_language)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/Program Files/Microsoft Visual Studio/2022/Preview/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/cl.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35214 for x64
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      CMakeCCompilerId.c
+      Microsoft (R) Incremental Linker Version 14.44.35214.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      /out:CMakeCCompilerId.exe 
+      CMakeCCompilerId.obj 
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/projects/DTE-3607/build/CMakeFiles/3.30.5/CompilerIdC/CMakeCCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:1243 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:250 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:89 (enable_language)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    message: |
+      Detecting C compiler /showIncludes prefix:
+        main.c
+        Note: including file: C:\\projects\\DTE-3607\\build\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Note: including file: "
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:89 (enable_language)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-dx02ge"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-dx02ge"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-dx02ge'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_dc02a
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_dc02a.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_dc02a.dir\\ /FS -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_dc02a.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_dc02a.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_dc02a.exe /implib:cmTC_dc02a.lib /pdb:cmTC_dc02a.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:89 (enable_language)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/PROGRA~1/MICROS~3/2022/Preview/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:89 (enable_language)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    message: |
+      Running the C compiler's linker: "C:/PROGRA~1/MICROS~3/2022/Preview/VC/Tools/MSVC/1444~1.352/bin/Hostx64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35214.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:222 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-8sa8a8"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-8sa8a8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-8sa8a8'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_39e53
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_39e53.dir\\src.c.obj /FdCMakeFiles\\cmTC_39e53.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8sa8a8\\src.c
+        \x1b[31mFAILED: \x1b[0mCMakeFiles/cmTC_39e53.dir/src.c.obj 
+        C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo -DCMAKE_HAVE_LIBC_PTHREAD  /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_39e53.dir\\src.c.obj /FdCMakeFiles\\cmTC_39e53.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8sa8a8\\src.c
+        C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8sa8a8\\src.c(1): fatal error C1083: Cannot open include file: 'pthread.h': No such file or directory
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:222 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-cyyld9"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-cyyld9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-cyyld9'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_845fb
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_845fb.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_845fb.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cyyld9\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_845fb.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_845fb.dir\\CheckFunctionExists.c.obj  /out:cmTC_845fb.exe /implib:cmTC_845fb.lib /pdb:cmTC_845fb.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_845fb.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_845fb.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_845fb.dir\\CheckFunctionExists.c.obj  /out:cmTC_845fb.exe /implib:cmTC_845fb.lib /pdb:cmTC_845fb.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_845fb.dir\\CheckFunctionExists.c.obj /out:cmTC_845fb.exe /implib:cmTC_845fb.lib /pdb:cmTC_845fb.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_845fb.dir/intermediate.manifest CMakeFiles\\cmTC_845fb.dir/manifest.res" failed (exit code 1104) with the following output:
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib'\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:896 (_find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:222 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-5gi1ek"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-5gi1ek"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-5gi1ek'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_cc781
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_cc781.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_cc781.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5gi1ek\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_cc781.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_cc781.dir\\CheckFunctionExists.c.obj  /out:cmTC_cc781.exe /implib:cmTC_cc781.lib /pdb:cmTC_cc781.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_cc781.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_cc781.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_cc781.dir\\CheckFunctionExists.c.obj  /out:cmTC_cc781.exe /implib:cmTC_cc781.lib /pdb:cmTC_cc781.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_cc781.dir\\CheckFunctionExists.c.obj /out:cmTC_cc781.exe /implib:cmTC_cc781.lib /pdb:cmTC_cc781.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_cc781.dir/intermediate.manifest CMakeFiles\\cmTC_cc781.dir/manifest.res" failed (exit code 1104) with the following output:
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib'\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:176 (check_function_exists)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:287 (check_lapack_libraries)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for cheev_"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-i4cjkk"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-i4cjkk"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "LAPACK_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-i4cjkk'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_6dd0e
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=cheev_ /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_6dd0e.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_6dd0e.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i4cjkk\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_6dd0e.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_6dd0e.dir\\CheckFunctionExists.c.obj  /out:cmTC_6dd0e.exe /implib:cmTC_6dd0e.lib /pdb:cmTC_6dd0e.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_6dd0e.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_6dd0e.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_6dd0e.dir\\CheckFunctionExists.c.obj  /out:cmTC_6dd0e.exe /implib:cmTC_6dd0e.lib /pdb:cmTC_6dd0e.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_6dd0e.dir\\CheckFunctionExists.c.obj /out:cmTC_6dd0e.exe /implib:cmTC_6dd0e.lib /pdb:cmTC_6dd0e.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_6dd0e.dir/intermediate.manifest CMakeFiles\\cmTC_6dd0e.dir/manifest.res" failed (exit code 1120) with the following output:
+        CheckFunctionExists.c.obj : error LNK2019: unresolved external symbol cheev_ referenced in function main
+        cmTC_6dd0e.exe : fatal error LNK1120: 1 unresolved externals\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:176 (check_function_exists)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:350 (check_lapack_libraries)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for cheev_"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-jt5692"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-jt5692"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "LAPACK_openblas_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-jt5692'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_788be
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=cheev_ /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_788be.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_788be.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jt5692\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_788be.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_788be.dir\\CheckFunctionExists.c.obj  /out:cmTC_788be.exe /implib:cmTC_788be.lib /pdb:cmTC_788be.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        \x1b[31mFAILED: \x1b[0mcmTC_788be.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_788be.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_788be.dir\\CheckFunctionExists.c.obj  /out:cmTC_788be.exe /implib:cmTC_788be.lib /pdb:cmTC_788be.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        LINK Pass 1: command "C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_788be.dir\\CheckFunctionExists.c.obj /out:cmTC_788be.exe /implib:cmTC_788be.lib /pdb:cmTC_788be.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_788be.dir/intermediate.manifest CMakeFiles\\cmTC_788be.dir/manifest.res" failed (exit code 1120) with the following output:
+        CheckFunctionExists.c.obj : error LNK2019: unresolved external symbol cheev_ referenced in function main
+        cmTC_788be.exe : fatal error LNK1120: 1 unresolved externals\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:176 (check_function_exists)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/FindLAPACK.cmake:457 (check_lapack_libraries)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "C:/projects/DTE-3607/build/.qtc/package-manager/maintenance_tool_provider.cmake:322 (find_package)"
+      - "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack/vcpkg-cmake-wrapper.cmake:19 (_find_package)"
+      - "C:/Users/hp/vcpkg/scripts/buildsystems/vcpkg.cmake:850 (include)"
+      - "3rdparty/gmlib/CMakeLists.txt:33 (find_package)"
+    checks:
+      - "Looking for cheev_"
+    directories:
+      source: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-zwps5a"
+      binary: "C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-zwps5a"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/hp/vcpkg/installed/x64-windows/share/lapack;C:/Users/hp/vcpkg/installed/x64-windows/share/lapack"
+      VCPKG_INSTALLED_DIR: "C:/Users/hp/vcpkg/installed"
+      VCPKG_PREFER_SYSTEM_LIBS: "OFF"
+      VCPKG_TARGET_TRIPLET: "x64-windows"
+      Z_VCPKG_ROOT_DIR: "C:/Users/hp/vcpkg"
+    buildResult:
+      variable: "LAPACK_lapack_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/DTE-3607/build/CMakeFiles/CMakeScratch/TryCompile-zwps5a'
+        
+        Run Build Command(s): C:/Qt/Tools/Ninja/ninja.exe -v cmTC_e3513
+        [1/2] C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\HostX64\\x64\\cl.exe  /nologo   /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=cheev_ /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_e3513.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_e3513.dir\\ /FS -c C:\\projects\\DTE-3607\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zwps5a\\CheckFunctionExists.c
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E vs_link_exe --intdir=CMakeFiles\\cmTC_e3513.dir --rc=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\rc.exe --mt=C:\\PROGRA~2\\WI3CF2~1\\10\\bin\\100261~1.0\\x64\\mt.exe --manifests  -- C:\\PROGRA~1\\MICROS~3\\2022\\Preview\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\link.exe /nologo CMakeFiles\\cmTC_e3513.dir\\CheckFunctionExists.c.obj  /out:cmTC_e3513.exe /implib:cmTC_e3513.lib /pdb:cmTC_e3513.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\lapack.lib  C:\\Users\\hp\\vcpkg\\installed\\x64-windows\\debug\\lib\\openblas.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        
+      exitCode: 0
+...
